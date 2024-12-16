@@ -8,3 +8,6 @@ Imagine you're a SOC Analyst working at a large corporation's security operation
 You receive 4 PCAP files from your team, each roughly 500MB in size. They are labeled with timestamps from last night's network traffic.
 
 The files are already indexed but need deep inspection to determine if they contain signs of a new or ongoing attack (e.g., DDoS, data exfiltration, or APT activity).
+
+Files: [soc-analyst.zip.zip](https://github.com/user-attachments/files/18158171/soc-analyst.zip.zip)
+ 
