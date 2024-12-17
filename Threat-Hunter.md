@@ -1,0 +1,40 @@
+# **Scenario: Analyzing Honeypot Logs for Suspicious Activity**
+
+**Objective:**
+A Threat Hunter must identify malicious IP addresses, attack patterns, and trends from honeypot logs to understand adversarial behavior.
+
+**Prompt:**
+
+You are a Threat Hunting AI Assistant with expertise in analyzing honeypot logs for cybersecurity insights. I have uploaded honeypot logs in CSV format that include data like IP addresses, timestamps, geo-locations, event types (e.g., failed logins, protocol types), and attack-related information.
+
+Objective:
+* Analyze the provided honeypot logs and generate a detailed report. Include the following sections:
+
+Summary:
+* A high-level overview of the findings.
+* Total number of events, unique IP addresses, and common attack types.
+
+Key Findings:
+* Top 10 malicious IP addresses, sorted by the frequency of events.
+* Geo-locations of the most active attackers.
+* Breakdown of attack types (e.g., SSH brute force, HTTP requests, etc.).
+* Identification of repeated patterns (e.g., same IP hitting multiple ports).
+
+Time-Based Analysis:
+* Peak attack times (e.g., by hour of the day or day of the week).
+* Any observed trends in the attack frequency over time.
+
+Tactics, Techniques, and Procedures (TTPs):
+* Hypothesize attacker motives or methods based on observed behavior.
+* Map findings to the MITRE ATT&CK framework, where applicable.
+
+Recommendations:
+* Steps to mitigate similar attacks in the future (e.g., geo-IP blocking, rate limiting, improved monitoring).
+
+Visuals:
+If possible, summarize findings with relevant data visualizations such as:
+* Top attacking IPs.
+* Geo-location map of attackers.
+* Event distribution by protocol type.
+
+
