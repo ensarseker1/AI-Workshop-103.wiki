@@ -95,3 +95,5 @@ Medium Severity: Phishing Attempt
 * Incident Response Plan: Develop an incident response plan to address any potential security incidents.
 
 Please note that this is a high-level analysis, and further investigation may be necessary to confirm the presence of actual threats or identify additional tactics, techniques, and procedures (TTPs) used by the attacker(s).
+
+### **Napkin AI: https://app.napkin.ai/**
