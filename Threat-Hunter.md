@@ -45,4 +45,84 @@ Results from Local LLM:
 
 <img width="685" alt="image" src="https://github.com/user-attachments/assets/3ffad897-1ee7-442b-98bd-9ff02c0e1e23" />
 
+**Understanding the Data**
+
+The dataset has the following key columns:
+
+`datetime`: Timestamp of the event.
+`srcstr`: Source IP address in a string format.
+`cc`: Country code.
+`country`: Country of origin.
+`proto`: Protocol used (TCP/UDP).
+`spt`: Source port.
+`dpt`: Destination port.
+`latitude and longitude`: Geographical coordinates of attackers.
+`type`: Type of event (currently has many missing values).
+
+<img width="688" alt="image" src="https://github.com/user-attachments/assets/e9a00e45-cc10-456f-a0e3-471a724c4bcd" />
+
+
+
+![output](https://github.com/user-attachments/assets/0e69fe93-1871-4006-8fd5-c27ec884c924)
+
+
+# Summary of Honeypot Analysis
+
+## High-Level Findings
+- **Total Events**: 451,581  
+- **Unique IP Addresses**: 69,602  
+- **Top Protocols**: TCP, UDP, and ICMP.  
+
+### Top 5 Geo-Locations:
+1. China (42%)  
+2. United States (20%)  
+3. Japan, Iran, and Taiwan.  
+
+---
+
+## Key Observations
+
+### Top 10 Malicious IPs:
+- The most active IP, `175.146.199.252`, generated **18,472 events**.  
+- Most IPs are concentrated in **China**, the **U.S.**, and **Iran**.  
+
+### Top Ports Targeted:
+- **Port 1433** (MS SQL Server): 109,425 events.  
+- **Port 445** (SMB): High frequency indicates **SMB scanning/brute-force** attempts.  
+- **Port 3389** (RDP): Often exploited for unauthorized access.  
+
+### Attack Times:
+- **Peak Activity** occurs during early morning hours (UTC).  
+- Trends suggest continuous **automated scanning**.  
+
+---
+
+## TTPs Analysis
+
+### Attack Motives:
+Likely **automated tools** scanning for exposed services such as SQL, RDP, and SMB.
+
+### MITRE ATT&CK Mapping:
+- **Initial Access**: T1078 (Valid Accounts), T1133 (Exploiting Public-Facing Applications)  
+- **Discovery**: T1046 (Network Service Scanning)  
+- **Lateral Movement**: T1021 (Remote Services)  
+
+---
+
+## Recommendations
+
+1. **Geo-IP Blocking**:  
+   Restrict traffic from high-frequency attacker regions (e.g., China and Iran).  
+
+2. **Port Restrictions**:  
+   - Block unused ports like **1433 (SQL)**, **3389 (RDP)**, and **445 (SMB)**.  
+
+3. **Rate Limiting**:  
+   Deploy rate-limiting policies to slow down brute-force attacks.  
+
+4. **Monitoring and Alerts**:  
+   Implement alerts for repeated hits on critical ports.  
+
+
+
 
