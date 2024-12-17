@@ -1,3 +1,10 @@
+
+<img width="232" alt="image" src="https://github.com/user-attachments/assets/a7445d44-ed36-4115-8ffb-a663df2a4abd" />
+
+Cyber Sleuth & Intrusion Detective, Event Whisperer & Threat Tamer, Guardian of the Firewall & Slayer of Phish, Security Sentinel with a Side of Sarcasm, SOC Ninja: Defending Networks One Log at a Time, Digital Crime Fighter & Log Investigator Extraordinaire, Threat Hunter & Event Analyzer - I See What You Did There, Log Overlord & Malware Slayer, SIEM-ple Analyst by Day, Cyber Vigilante by Night, The Cybersecurity Sherlock - Solving Digital Mysteries, Phish Finder & Log Whisperer, Hacker’s Worst Nightmare & Log Jockey, Cyber Defender: Protector of All Things Digital, SOC Analyst: Catching Threats, Not Feelings, Security Sleuth: Making Sense of Chaos
+
+
+
 ## Scenario: "AI-Enhanced SOC Investigation"
 
 **Context:**
