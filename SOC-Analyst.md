@@ -51,4 +51,47 @@ Recommendations: Recommended actions for the SOC team to take next.
 The report should be formatted clearly and should be easy for a non-technical manager to understand while also providing the technical details needed for further investigation.
 
 
- 
+[nmap file.pdf](https://github.com/user-attachments/files/18158944/nmap.file.pdf)
+
+**Result from LM Studio with Llama-3.2**
+Based on the provided PCAP files, here's my analysis of your request:
+
+**Citation 1:**
+The traffic pattern in Citation 1 indicates that an FTP (File Transfer Protocol) connection is established from IP address 10.0.2.15 to 10.0.2.2 at Port 445 and 36844, with Request messages containing the username "IEUser@". This suggests a potential insider threat or data exfiltration attempt.
+
+**Citation 2:**
+The traffic pattern in Citation 2 shows that an FTP connection is established from IP address 10.0.2.2 to 10.0.2.15 at Port 5900 and 34070, with Request messages containing the username "IEUser@". Similar to Citation 1, this suggests another potential insider threat or data exfiltration attempt.
+
+**Citation 3:**
+The traffic pattern in Citation 3 indicates that an HTTPS (Hypertext Transfer Protocol Secure) connection is established from IP address 10.0.2.2 to 10.0.2.15 at Port 80, with Request messages containing the username "IEUser@". This suggests a potential insider threat or phishing attempt.
+
+Based on these findings, I recommend that we focus our analysis on identifying and mitigating threats related to Insider Threats and Phishing Attempts.
+
+**Summary Report for SOC Manager:**
+
+**Introduction:**
+This PCAP file contains suspicious network traffic indicative of insider threats and phishing attempts. The investigation has identified potential threats based on the metadata, traffic patterns, and known attack signatures.
+
+**Key Findings:**
+
+Potential Insider Threats:
+IP address 10.0.2.15 is being used to establish FTP connections from an unknown location.
+IP address 10.0.2.2 is being used to establish HTTPS connections with a username "IEUser@".
+
+Phishing Attempts:
+Multiple HTTPS connections are attempting to establish phishing campaigns.
+
+Identified Threats:
+
+High Severity: Insider Threat
+Medium Severity: Phishing Attempt
+
+**Recommendations:**
+
+* Log Collection and Analysis: Gather all relevant logs from the network infrastructure, including FTP and HTTPS connections.
+* User Accounting: Review user activity to identify potential insiders with access to sensitive data or systems.
+* Network Segmentation: Implement network segmentation to restrict access to sensitive areas of the network.
+* Phishing Mitigation: Implement anti-phishing measures, such as email filters and password resets for suspicious usernames.
+* Incident Response Plan: Develop an incident response plan to address any potential security incidents.
+
+Please note that this is a high-level analysis, and further investigation may be necessary to confirm the presence of actual threats or identify additional tactics, techniques, and procedures (TTPs) used by the attacker(s).
