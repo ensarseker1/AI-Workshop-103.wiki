@@ -38,3 +38,5 @@ If possible, summarize findings with relevant data visualizations such as:
 * Event distribution by protocol type.
 
 
+**Honeypot Logs:** 
+[AWS_Honeypot_marx-geo.csv.zip](https://github.com/user-attachments/files/18159053/AWS_Honeypot_marx-geo.csv.zip)
