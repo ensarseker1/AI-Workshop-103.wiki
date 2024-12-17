@@ -40,3 +40,9 @@ If possible, summarize findings with relevant data visualizations such as:
 
 **Honeypot Logs:** 
 [AWS_Honeypot_marx-geo.csv.zip](https://github.com/user-attachments/files/18159053/AWS_Honeypot_marx-geo.csv.zip)
+
+Results from Local LLM:
+
+<img width="685" alt="image" src="https://github.com/user-attachments/assets/3ffad897-1ee7-442b-98bd-9ff02c0e1e23" />
+
+
