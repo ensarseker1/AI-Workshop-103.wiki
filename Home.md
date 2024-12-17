@@ -113,3 +113,99 @@ For more detailed instructions, troubleshooting, or updates, always refer to the
 
 Happy installing!
 
+# Installing bolt.new to Pinokio
+
+This guide will walk you through the process of installing **bolt.new** to **Pinokio**, enabling you to easily integrate and manage your workflows across multiple environments.
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+- **Pinokio** installed on your system (either Windows or Linux).
+- A stable internet connection to download necessary dependencies.
+- Administrative privileges to install packages.
+
+## Step-by-Step Installation Guide
+
+### 1. Open Pinokio
+Launch **Pinokio** on your system. If you haven't done so already, follow the steps in the [Pinokio Installation Guide](https://example.com) to set up **Pinokio**.
+
+---
+
+### 2. Download bolt.new Package
+
+#### For Windows:
+- Visit the **bolt.new** official website or the release page for **Windows**.
+- Download the latest **.exe** installer for Windows.
+  
+#### For Linux (Ubuntu/Debian-based distributions):
+- Open a terminal window and use `wget` or `curl` to download the **bolt.new** installation package. For example:
+
+    ```bash
+    wget https://example.com/bolt.new-linux.tar.gz
+    ```
+
+    Or:
+
+    ```bash
+    curl -LO https://example.com/bolt.new-linux.tar.gz
+    ```
+
+---
+
+### 3. Extract the Package (Linux Only)
+For Linux users, once the `.tar.gz` file is downloaded, navigate to your **Downloads** directory and extract the package using the following command:
+
+```bash
+tar -xvzf bolt.new-linux.tar.gz
+```
+
+---
+### 4. Install bolt.new
+
+#### For Windows:
+- Once the `.exe` installer is downloaded, locate the file (usually in the "Downloads" folder).
+- Double-click the installer and follow the on-screen prompts to install **bolt.new**.
+
+#### For Linux:
+- Navigate to the extracted folder (if you haven’t already):
+
+    ```bash
+    cd bolt.new-linux
+    ```
+
+- Install **bolt.new** by running the installation script:
+
+    ```bash
+    sudo ./install.sh
+    ```
+
+---
+
+### 5. Integrate bolt.new with Pinokio
+
+Once **bolt.new** is installed, you can integrate it with **Pinokio** to manage your workflows:
+
+1. Open **Pinokio** and go to the **Configuration** tab.
+2. Select the **bolt.new** option from the available environment tools.
+3. Follow the on-screen prompts to link **bolt.new** with the desired environments or workflows.
+
+---
+
+### 6. Run bolt.new
+
+After successful integration, you can run **bolt.new** from within **Pinokio**:
+
+#### For Windows:
+- Open the **Start Menu** and search for **bolt.new**.
+- Click to launch the application.
+
+#### For Linux:
+- Open the terminal and run the following command:
+
+    ```bash
+    bolt.new
+    ```
+
+
+
+
