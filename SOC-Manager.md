@@ -7,7 +7,7 @@ Honeypot Analysis Report (focusing on malicious scans and automated attack patte
 
 Ransomware Incident Report (active ransomware on Finance-SRV01, isolated but triggered via phishing): [soc_ransomware_incident_report.pdf](https://github.com/user-attachments/files/18159678/soc_ransomware_incident_report.pdf)
 
-**_What do you need to take as a SOC Manager?_**
+**_What actions do you need to take as a SOC Manager?_**
 
 **LLMs Response**
 
