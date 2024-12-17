@@ -1,6 +1,6 @@
 # Welcome to the AI-Workshop-103 wiki!
 
-# Pinokio Installation Guide
+# 1. Pinokio Installation Guide
 
 To install Pinokio on your computer, follow the steps outlined below. Pinokio is a tool for managing and running multiple operating systems and environments, so the installation process can depend on your specific operating system. I'll provide instructions for a general guide for both Windows and Linux (Ubuntu) systems. Make sure to check the official website or documentation for any specific requirements.
 
@@ -113,7 +113,7 @@ For more detailed instructions, troubleshooting, or updates, always refer to the
 
 Happy installing!
 
-# Installing bolt.new to Pinokio
+# 2. Installing bolt.new to Pinokio
 
 This guide will walk you through the process of installing **bolt.new** to **Pinokio**, enabling you to easily integrate and manage your workflows across multiple environments.
 
